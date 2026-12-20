@@ -362,3 +362,25 @@ MigrationBackup/
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
 
+# Local config & secrets
+appsettings.Local.json
+appsettings.*.local.json
+.env
+.env.*
+*.pfx
+*.p12
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Other IDEs
+.vscode/
+.idea/
+
+# Logs & local databases
+*.log
+*.db
+*.sqlite
+*.sqlite3
