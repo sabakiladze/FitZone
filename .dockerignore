@@ -10,3 +10,5 @@
 **/TestResults
 Dockerfile*
 docker-compose*
+FitZone.Web
+FitZone.Testing
