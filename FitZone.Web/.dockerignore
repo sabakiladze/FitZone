@@ -1,0 +1,14 @@
+﻿**/.env
+**/.env.*
+**/secrets.json
+**/TestResults
+**/*.md
+**/bin
+**/obj
+**/.vs
+**/*user
+**/.git
+**/>vscode
+**/.idea
+Dockerfile*
+docker-compose*
