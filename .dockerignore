@@ -6,9 +6,9 @@
 **/.vscode
 **/.idea
 **/.env
-**/.env.*
+**/.env.
 **/TestResults
 Dockerfile*
 docker-compose*
 FitZone.Web
-FitZone.Testing
+FitZone.Testings
